@@ -10,6 +10,8 @@ Please feel free to submit suggestions, bug reports, and enhancement requests!
    * Interactive server selection
    * Interactive log location
    * Replace hardcoded command paths with "which" paths?
+   * Use numbered selection instead of text input
+   * Add colors?
 6. Change user prompts from using "echo" to using "printf"
 7. Create custom scripts for user
 8. Add GNU LICENSE
