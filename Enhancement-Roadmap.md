@@ -24,3 +24,4 @@ Please feel free to submit suggestions, bug reports, and enhancement requests!
    * Remove customRestart.sh file
    * Comment out/remove AUTOSTART="all" from /etc/default/openvpn
 11. Add verification page before committing/finalizing script
+12. Rename project and create a lightweight version just for checking/keeping network connectivity (no need for VPN)
