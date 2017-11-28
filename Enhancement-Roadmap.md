@@ -12,3 +12,13 @@ Please feel free to submit suggestions, bug reports, and enhancement requests!
    * Replace hardcoded command paths with "which" paths?
 6. Change user prompts from using "echo" to using "printf"
 7. Create custom scripts for user
+8. Add GNU LICENSE
+   * Add to master branch
+   * Add to splash when running program
+   * Add to "show" command within program
+9. Add additional commands within the interactive program
+10. Add ability to rollback/reset changes made by script
+   * Remove line from crontab
+   * Remove customRestart.sh file
+   * Comment out/remove AUTOSTART="all" from /etc/default/openvpn
+11. Add verification page before committing/finalizing script
