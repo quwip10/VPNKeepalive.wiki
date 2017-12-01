@@ -8,4 +8,4 @@ git clone https://github.com/quwip10/VPNKeepalive.git
 
 Command to clone current beta version under active development is:
 
-git clone -b crontab-patch --single-branch https://github.com/quwip10/VPNKeepalive.git
+git clone -b interactive-patch --single-branch https://github.com/quwip10/VPNKeepalive.git
