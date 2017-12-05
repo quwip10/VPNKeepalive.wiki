@@ -2,10 +2,10 @@ Welcome to the VPNKeepalive wiki!
 
 See the Enhancement Roadmap for the project plan. 
 
-Current stable version (requires script editing) is:
+Current stable version is:
 
 git clone https://github.com/quwip10/VPNKeepalive.git
 
-Command to clone current beta version under active development is:
+Command to clone original hard-coded script is:
 
-git clone -b interactive-patch --single-branch https://github.com/quwip10/VPNKeepalive.git
+git clone -b original-script-archive --single-branch https://github.com/quwip10/VPNKeepalive.git
